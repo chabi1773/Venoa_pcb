@@ -171,6 +171,10 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=CUXMPBYJ
 
+[GeneratedDocument1]
+DocumentPath=Project Outputs for Venoa\Design Rule Check - Venoa.html
+DItemRevisionGUID=
+
 [Configuration1]
 Name=Sources
 ParameterCount=0
